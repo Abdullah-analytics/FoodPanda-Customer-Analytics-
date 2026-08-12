@@ -19,7 +19,7 @@ The project focuses on a few key areas of the business:
 - Customer behavior and order frequency
 - Customer churn and retention
 - Loyalty points and repeat orders
-- Monthly and quarterly revenue
+- Monthly and quarterly revenueg
 - Restaurant and dish performance
 - Customer spending and average order value
 - Payment method usage
